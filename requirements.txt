@@ -1,0 +1,18 @@
+# Climate Technology ELT Pipeline - Python Dependencies
+
+# Data manipulation
+pandas==2.0.3
+numpy==1.24.3
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# API and web requests
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Specific data sources
+pytrends==4.9.2          # Google Trends
+yfinance==0.2.28         # Yahoo Finance
+
